@@ -13,6 +13,8 @@ My certificates and badges in AI, data and BI.
 
 | Badge | Issuer | Date | Verify |
 | --- | --- | --- | --- |
+| Claude 101 | Claude Academy (Anthropic) | Dec 21, 2026 | [View badge](https://academy.claude.com/badges/4356922a-a028-446e-af3b-126f2a983ba3) |
 | AI Fluency: Framework & Foundations | Claude Academy (Anthropic) | Dec 20, 2026 | [View badge](https://academy.claude.com/badges/1a8c5c41-de4e-4708-bda9-8ba337d0d19f) |
 
-[![AI Fluency badge](AI_Fluency_Badge.png)](https://academy.claude.com/badges/1a8c5c41-de4e-4708-bda9-8ba337d0d19f)
+<a href="https://academy.claude.com/badges/4356922a-a028-446e-af3b-126f2a983ba3"><img src="Claude_101_Badge.png" alt="Claude 101 badge" width="400"></a>
+<a href="https://academy.claude.com/badges/1a8c5c41-de4e-4708-bda9-8ba337d0d19f"><img src="AI_Fluency_Badge.png" alt="AI Fluency badge" width="400"></a>
