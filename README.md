@@ -6,6 +6,7 @@ My certificates and badges in AI, data and BI.
 
 | Certificate | Issuer | Date | Verify |
 | --- | --- | --- | --- |
+| [Excel Fundamentals for Data Analysis](Macquarie_Excel_Fundamentals_for_Data_Analysis_Certificate.pdf) | Macquarie University (Coursera) | Dec 26, 2026 | [Verify](https://coursera.org/verify/0DFINITNGRYK) |
 | [Excel for Data Analysis: Essential Skills & Techniques](IBM_Excel_for_Data_Analysis_Certificate.pdf) | IBM (Coursera) | Dec 22, 2026 | [Verify](https://coursera.org/verify/VWGY7PP2WF2N) |
 | [Claude Code in Action](Anthropic_Claude_Code_in_Action_Certificate.png) | Anthropic (Coursera) | Dec 21, 2026 | [Verify](https://coursera.org/verify/9QB2KSUS2ARK) |
 | [Generative AI Essentials: From Fundamentals to Real-World Applications](IBM_Generative_AI_Essentials_Certificate.png) | IBM (Coursera) | Dec 20, 2026 | [Verify](https://coursera.org/verify/5C0N2BIA1KT3) |
